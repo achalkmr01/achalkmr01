@@ -77,7 +77,7 @@
 
 <p>At <strong>YourDOST</strong>, I tested counselling journeys spanning chat, video, voice, and face-to-face sessions. My work covered test planning and case design, UI and functional testing, API checks with Postman, SQL-based test data, and defect follow-through with developers.</p>
 
-<p>At <strong>Doppelio</strong>, I test AI agents. This adds a new dimension to my QA work: checking how an agent behaves across different scenarios, alongside the application and API testing I’ve done throughout my career.</p>
+<p>At <strong>Doppelio</strong>, I test AI agents and LLM applications using <strong>MCP, DeepEval, RAG, embeddings, and vector databases</strong>. My focus includes agent and tool interactions, retrieval quality, response relevance and faithfulness to retrieved context, and behavior across varied scenarios. I also look for failure cases such as unsupported answers, weak retrieval, and unsafe or incorrect tool use.</p>
 
 <h2>Currently exploring</h2>
 
