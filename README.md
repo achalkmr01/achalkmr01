@@ -1,10 +1,11 @@
 <div align="center">
   <h1>Achal Kumar Singh</h1>
-  <h3>Quality Engineer · Test Automation · AI for QA</h3>
+  <h3>QA Engineer · 5+ Years in Quality Engineering · Test Automation · AI for QA</h3>
   <p><strong>I turn curiosity into test ideas, test ideas into evidence, and evidence into better software.</strong></p>
   <p>
     <a href="mailto:achalkmr01@gmail.com">Email</a> ·
     <a href="https://github.com/achalkmr01?tab=repositories">Repositories</a> ·
+    <a href="https://www.linkedin.com/in/achal-kumar-singh-98001953/">LinkedIn</a> ·
     India
   </p>
   <p>
@@ -19,9 +20,9 @@
 
 <h2>My story</h2>
 
-<p>I came to software through healthcare. I began my career in the government health sector, then made a deliberate move into technology. That experience still shapes how I approach quality: software is more than screens and features; people rely on it to get things done.</p>
+<p>I’ve worked as a <strong>QA Engineer at AreteMinds since December 2021</strong>. My engagements include <strong>YourDOST</strong> (May 2022–November 2023) and <strong>Doppelio</strong>, where I’ve been testing AI agents since February 2025. For YourDOST, I prepared test plans, scenarios, and test cases; performed UI, functional, and Postman API testing; used SQL to prepare and verify test data; tracked defects; and worked with developers through bug closure.</p>
 
-<p>As a QA Engineer, I’ve worked with teams building healthcare and wellbeing products across web and mobile. My work has included turning requirements into test scenarios, validating APIs, checking data with SQL, investigating defects, and supporting releases. I’ve grown from hands-on functional testing into automation with Python and Selenium, CI/CD, cloud environments, and AI-assisted QA.</p>
+<p>Since then, I’ve worked with teams building healthcare and wellbeing products across web and mobile. My work has included turning requirements into test scenarios, validating APIs, checking data with SQL, investigating defects, and supporting releases. I’ve grown from hands-on functional testing into automation with Python and Selenium, CI/CD, cloud environments, and AI-assisted QA.</p>
 
 <p>Today, I’m learning by building practical tools around test planning, reusable QA workflows, and AI agents. I start with three questions:</p>
 
