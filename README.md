@@ -73,9 +73,11 @@
   </tbody>
 </table>
 
-<h2>What experience taught me</h2>
+<h2>Experience across product QA and AI agents</h2>
 
-<p>Working with counselling, health-service, lab-testing, and wellness products taught me that quality starts with understanding the user journey. A useful test reflects a real need, produces clear evidence, and helps the team decide what to do next. Automation matters when it makes that feedback faster and more dependable.</p>
+<p>At <strong>YourDOST</strong>, I tested counselling journeys spanning chat, video, voice, and face-to-face sessions. My work covered test planning and case design, UI and functional testing, API checks with Postman, SQL-based test data, and defect follow-through with developers.</p>
+
+<p>At <strong>Doppelio</strong>, I test AI agents. This adds a new dimension to my QA work: checking how an agent behaves across different scenarios, alongside the application and API testing I’ve done throughout my career.</p>
 
 <h2>Currently exploring</h2>
 
